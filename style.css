@@ -134,11 +134,21 @@ button {
 }
 
 .topbar__mark {
+  position: relative;
   font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.5rem;
+  font-size: 1.75rem;
+  letter-spacing: -0.04em;
   text-decoration: none;
   line-height: 1;
+  padding: 0 0.15rem 0 0.55rem;
+  border-left: 3px double var(--red);
+}
+.topbar__mark em {
+  color: var(--red);
+  font-size: 0.9em;
+  position: relative;
+  top: 0.18em;
+  margin-left: -0.04em;
 }
 
 .topbar__nav {
