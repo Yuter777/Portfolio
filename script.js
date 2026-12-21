@@ -1,58 +1,186 @@
 "use strict";
 
-const SKILLS_DATA = [
+/* ------------------------------------------------------------
+   Every entry in the ledger. Newest first.
+   kind: product | client | work | play
+------------------------------------------------------------ */
+const WORKS = [
   {
-    category: "🖥️ Frontend Core",
-    skills: [
-      { name: "HTML5", icon: "devicon:html5", level: 95 },
-      { name: "CSS3", icon: "devicon:css3", level: 90 },
-      { name: "JavaScript", icon: "devicon:javascript", level: 90 },
-      { name: "TypeScript", icon: "devicon:typescript", level: 78 },
+    title: "Usta Daftar",
+    tag: "v2",
+    year: 2026,
+    kind: "product",
+    desc: "A notebook for tradesmen and foremen: attendance, pay, advances and the rest of what used to live in a paper daftar. Rebuilt from scratch in TypeScript.",
+    stack: ["TypeScript", "Vercel"],
+    links: [
+      { label: "Open the app", url: "https://usta-daftar-new.vercel.app" },
+      { label: "v1", url: "https://usta-daftar.vercel.app" },
+      { label: "Code", url: "https://github.com/Yuter777/UstaDaftarNew" },
     ],
   },
   {
-    category: "⚛️ Frameworks & Libraries",
-    skills: [
-      { name: "React", icon: "devicon:react", level: 85 },
-      { name: "Vue.js", icon: "devicon:vuejs", level: 70 },
-      { name: "Next.js", icon: "devicon:nextjs", level: 72 },
-      { name: "Nuxt.js", icon: "devicon:nuxtjs", level: 65 },
-      { name: "Redux", icon: "devicon:redux", level: 75 },
-      { name: "Bootstrap", icon: "devicon:bootstrap", level: 80 },
-      { name: "Sass/SCSS", icon: "devicon:sass", level: 82 },
-      { name: "Zustand", icon: "devicon:zustand", level: 70 },
-      { name: "Element Plus", icon: "devicon:vuejs", level: 68 },
-      { name: "Tailwind", icon: "devicon:tailwindcss", level: 85 },
+    title: "Usta Daftar Analytics",
+    year: 2026,
+    kind: "product",
+    desc: "The admin side of Usta Daftar — users, activity, sign-ins and the Telegram bot, in one panel.",
+    stack: ["TypeScript", "Charts"],
+    links: [
+      { label: "Open", url: "https://usta-daftar-analytics.vercel.app" },
+      { label: "Code", url: "https://github.com/Yuter777/usta-daftar-analytics" },
     ],
   },
   {
-    category: "🛠️ Tools, CMS & Platforms",
-    skills: [
-      { name: "Vite", icon: "devicon:vitejs", level: 95 },
-      { name: "Git", icon: "devicon:git", level: 88 },
-      { name: "GitHub", icon: "devicon:github", level: 88 },
-      { name: "VS Code", icon: "devicon:vscode", level: 95 },
-      { name: "Cursor", icon: "simple-icons:cursor", level: 85 },
-      { name: "Claude", icon: "simple-icons:anthropic", level: 80 },
-      { name: "Node.js", icon: "devicon:nodejs", level: 65 },
-      { name: "AI Engineering", icon: "hugeicons:ai-brain-05", level: 70 },
-      { name: "Node.js", icon: "devicon:nodejs", level: 65 },
-      { name: "Claude", icon: "logos:claude-icon", level: 70 },
-      { name: "Firebase", icon: "devicon:firebase", level: 70 },
-      { name: "Responsive Design", icon: "material-symbols:devices", level: 92 },
-      { name: "Debugging", icon: "devicon:chrome", level: 90 },
-      { name: "Performance", icon: "material-symbols:speed", level: 85 },
-      { name: "Google Analytics", icon: "logos:google-analytics", level: 72 },
-      { name: "Chrome DevTools", icon: "devicon:chrome", level: 90 },
-      { name: "REST APIs", icon: "devicon:fastapi", level: 85 },
+    title: "Bura",
+    year: 2026,
+    kind: "play",
+    desc: "Bura, the card game, playable in the browser.",
+    stack: ["TypeScript"],
+    links: [
+      { label: "Play", url: "https://bura-karta.vercel.app" },
+      { label: "Code", url: "https://github.com/Yuter777/Bura" },
     ],
   },
-];
-
-const PROJECTS_DATA = [
   {
-    title: "Mars IT CRM (Management Platform)",
-    desc: "Mars IT CRM is the company’s core management and monitoring platform for students, employees, and project coordination.",
+    title: "Dalniy.uz",
+    year: 2026,
+    kind: "client",
+    desc: "Website for a car headlight workshop — headlight repair, sale and buy-back.",
+    stack: ["TypeScript", "GSAP", "Lenis", "Three.js"],
+    images: ["images/CarsLight.png"],
+    links: [
+      { label: "dalniy.uz", url: "https://dalniy.uz" },
+      { label: "Code", url: "https://github.com/Yuter777/Dalniy_uz" },
+    ],
+  },
+  {
+    title: "MarketAI",
+    year: 2026,
+    kind: "product",
+    desc: "A marketplace for shops that lives inside Telegram.",
+    stack: ["Python", "Telegram Bot API"],
+    links: [{ label: "Code", url: "https://github.com/Yuter777/MarketAI" }],
+  },
+  {
+    title: "Davomat hisobi",
+    year: 2026,
+    kind: "client",
+    desc: "For a furniture workshop (Alayskiy Mebel): takes the attendance and payroll Google Sheet and makes it readable for everyone.",
+    stack: ["Vue 3", "Google Sheets"],
+    links: [
+      { label: "Open", url: "https://davomat-hisobi.vercel.app" },
+      { label: "Code", url: "https://github.com/Yuter777/Davomat-hisob" },
+    ],
+  },
+  {
+    title: "SportMuscle",
+    year: 2026,
+    kind: "client",
+    desc: "Online store for a sports nutrition shop.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    links: [
+      { label: "sportmuscle.uz", url: "https://www.sportmuscle.uz/" },
+      { label: "Code", url: "https://github.com/Yuter777/SportMuscle" },
+    ],
+  },
+  {
+    title: "XarajatAI",
+    year: 2026,
+    kind: "product",
+    desc: "Expense tracker — write down what you spent, see where the money goes.",
+    stack: ["Vue 3"],
+    links: [
+      { label: "Open", url: "https://xarajat-ai.vercel.app" },
+      { label: "Code", url: "https://github.com/Yuter777/XarajatAI" },
+    ],
+  },
+  {
+    title: "SportFood",
+    year: 2026,
+    kind: "client",
+    desc: "Storefront for sports food and nutrition.",
+    stack: ["JavaScript"],
+    links: [
+      { label: "Open", url: "https://sport-food-jet.vercel.app" },
+      { label: "Code", url: "https://github.com/Yuter777/SportFood" },
+    ],
+  },
+  {
+    title: "Daily Goal",
+    year: 2026,
+    kind: "play",
+    desc: "A small tracker for the goals of the day.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    links: [
+      { label: "Open", url: "https://daily-goal-kohl.vercel.app" },
+      { label: "Code", url: "https://github.com/Yuter777/DailyGoal" },
+    ],
+  },
+  {
+    title: "Qazo Namoz",
+    year: 2026,
+    kind: "product",
+    desc: "Helps Muslims count and make up missed prayers (qazo). Synced through Firebase so the count follows you between devices.",
+    stack: ["Vue 3", "Pinia", "Tailwind", "Firebase", "Firestore", "Element Plus"],
+    images: ["images/Qazonamozi.png"],
+    links: [
+      { label: "Open", url: "https://qazo-namoz.vercel.app/" },
+      { label: "Code", url: "https://github.com/Yuter777/Qazo-Namoz" },
+    ],
+  },
+  {
+    title: "Alucabond Master",
+    year: 2026,
+    kind: "client",
+    desc: "Site for a facade company working with aluminium composite panels — services and finished projects.",
+    stack: ["Vue 3", "Tailwind", "GSAP", "Lenis", "Three.js"],
+    images: ["images/Alucabond.png"],
+    links: [
+      { label: "Open", url: "https://alucabond-master.vercel.app/" },
+      { label: "Code", url: "https://github.com/Yuter777/Alucabond-Master" },
+    ],
+  },
+  {
+    title: "Toyana",
+    year: 2026,
+    kind: "product",
+    desc: "Keeps track of to'yana — the money and gifts exchanged at Uzbek weddings — so a family knows who gave what, and what to return.",
+    stack: ["Vue 3", "Pinia", "Tailwind", "Chart.js"],
+    images: ["images/Toyana.png"],
+    links: [
+      { label: "Open", url: "https://toyana.vercel.app/" },
+      { label: "Code", url: "https://github.com/Yuter777/Toyana" },
+    ],
+  },
+  {
+    title: "By Cakelend",
+    year: 2026,
+    kind: "client",
+    desc: "A bakery's site: the cakes, and a way to order one.",
+    stack: ["Vue 3", "Tailwind", "GSAP", "Lenis", "Three.js"],
+    images: ["images/By_cakelend.png"],
+    links: [
+      { label: "Open", url: "https://by-cakelend.vercel.app/" },
+      { label: "Code", url: "https://github.com/Yuter777/by.cakelend" },
+    ],
+  },
+  {
+    title: "Which Flag?",
+    year: 2026,
+    kind: "play",
+    desc: "Guess the country by its flag. Geography quiz, no framework.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    images: ["images/Flag-game.png"],
+    links: [
+      { label: "Play", url: "https://which-flag-game.vercel.app/" },
+      { label: "Code", url: "https://github.com/Yuter777/Which-flag-game" },
+    ],
+  },
+  {
+    title: "Mars IT CRM",
+    year: 2025,
+    kind: "work",
+    desc: "The company's internal platform for managing students, staff and groups — dashboards, schedules, drag-and-drop planning, live updates over sockets, Excel export, three languages.",
+    stack: ["Vue 3", "Element Plus", "Chart.js", "Socket.io", "Tailwind", "xlsx", "v-calendar", "i18n"],
     images: [
       "images/MarsCore.png",
       "images/MarsCore-2.png",
@@ -63,26 +191,14 @@ const PROJECTS_DATA = [
       "images/MarsCore-7.png",
       "images/MarsCore-8.png",
     ],
-    gradient: "linear-gradient(135deg, #7557fa 0%, #6284ff 100%)",
-    stack: [
-      "Vue 3",
-      "Element Plus",
-      "Chart.js",
-      "Socket.io",
-      "TailwindCSS",
-      "xlsx",
-      "v-calendar",
-      "vue-draggable-plus",
-      "i18n",
-    ],
-    category: "web",
-    liveUrl: null,
-    liveLocked: true,
-    codeUrl: null,
+    links: [{ label: "Private — internal tool" }],
   },
   {
-    title: "Mars IT LMS (Site for Students)",
-    desc: "Mars IT LMS is a learning management system designed for students and teachers. Enables continuous learning, online gradebook, homework submission, and monitoring. A fully modern and functional platform.",
+    title: "Mars IT LMS",
+    year: 2025,
+    kind: "work",
+    desc: "The students' side: lessons, an online gradebook, homework submission and a calendar, used daily by students and teachers.",
+    stack: ["Vue 3", "Element Plus", "FullCalendar", "Axios", "Sentry"],
     images: [
       "images/MarsLms.png",
       "images/MarsLms0.png",
@@ -92,766 +208,237 @@ const PROJECTS_DATA = [
       "images/MarsLms4.png",
       "images/MarsLms45.png",
     ],
-    gradient: "linear-gradient(135deg, #38b6ff 0%, #1f4068 100%)",
-    stack: [
-      "Vue 3",
-      "Element Plus",
-      "FullCalendar",
-      "Axios",
-      "Sentry",
-      "V-Calendar",
-    ],
-    category: "web",
-    liveUrl: null,
-    liveLocked: true,
-    codeUrl: null,
-  },
-  {
-    title: "Qazo Namoz",
-    desc: "An app to help Muslims track and make up missed prayers (qazo). Simple, clean interface for managing daily prayer schedules.",
-    image: "images/Qazonamozi.png",
-    gradient: "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
-    stack: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Fontawesome",
-      "Vue 3",
-      "Pinia",
-      "Tailwind",
-      "Vite",
-      "Firebase",
-      "Firestore",
-      "ElementPlus",
-    ],
-    category: "web",
-    liveUrl: "https://qazo-namoz.vercel.app/",
-    codeUrl: "https://github.com/Yuter777/Qazo-Namoz",
-  },
-
-  {
-    title: "Which Flag Game",
-    desc: "An interactive flag guessing game where players identify countries by their flags. A fun educational quiz built to test geography knowledge.",
-    image: "images/Flag-game.png",
-    gradient: "linear-gradient(135deg, #f7971e 0%, #ffd200 100%)",
-    stack: ["HTML", "CSS", "JavaScript"],
-    category: "web",
-    liveUrl: "https://which-flag-game.vercel.app/",
-    codeUrl: "https://github.com/Yuter777/Which-flag-game",
-  },
-  {
-    title: "Toyana",
-    desc: "A modern e-commerce website for a toy store. Features a clean product catalog, shopping experience, and responsive design.",
-    image: "images/Toyana.png",
-    gradient: "linear-gradient(135deg, #f953c6 0%, #b91d73 100%)",
-    stack: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "TailwindCSS",
-      "Vue 3",
-      "Vite",
-      "Pinia",
-      "Chart.js",
-    ],
-    category: "web",
-    liveUrl: "https://toyana.vercel.app/",
-    codeUrl: "https://github.com/Yuter777/Toyana",
-  },
-  {
-    title: "Husniddin Light",
-    desc: "A professional landing page for a lighting and electrical services company. Showcases services, portfolio, and contact information.",
-    image: "images/CarsLight.png",
-    gradient: "linear-gradient(135deg, #f7971e 0%, #ffd200 100%)",
-    stack: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "TailwindCSS",
-      "Vue 3",
-      "Vite",
-      "GSAP",
-      "Lenis",
-      "Three.js",
-    ],
-    category: "web",
-    liveUrl: "https://husniddin-light.vercel.app/",
-    codeUrl: "https://github.com/Yuter777/HusniddinLight",
-  },
-  {
-    title: "Alucabond Master",
-    desc: "A corporate website for an alucabond and facade construction company. Clean design with service showcase and project portfolio.",
-    image: "images/Alucabond.png",
-    gradient: "linear-gradient(135deg, #2193b0 0%, #6dd5ed 100%)",
-    stack: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "TailwindCSS",
-      "Vue 3",
-      "Vite",
-      "GSAP",
-      "Lenis",
-      "Three.js",
-    ],
-    category: "web",
-    liveUrl: "https://alucabond-master.vercel.app/",
-    codeUrl: "https://github.com/Yuter777/Alucabond-Master",
-  },
-  {
-    title: "By Cakelend",
-    desc: "A beautiful bakery and cake ordering website. Features an elegant product gallery, ordering system, and responsive layout.",
-    image: "images/By_cakelend.png",
-    gradient: "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-    stack: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "TailwindCSS",
-      "Vue 3",
-      "Vite",
-      "GSAP",
-      "Lenis",
-      "Three.js",
-    ],
-    category: "web",
-    liveUrl: "https://by-cakelend.vercel.app/",
-    codeUrl: "https://github.com/Yuter777/by.cakelend",
+    links: [{ label: "Private — internal tool" }],
   },
 ];
 
-const EXPERIENCE_DATA = [
-  {
-    period: "Mar 2025 — Dec 2025",
-    role: "Developer",
-    company: "Mars IT · Tashkent, Uzbekistan",
-    description:
-      "Full-time development at Mars IT: building and maintaining software with a focus on delivery, code quality, and collaboration. Daily workflows include Cursor, Claude Code, and practical iteration — shipping features end-to-end.",
-    tags: ["Mars IT", "Cursor", "Claude Code", "Teamwork"],
-  },
-  {
-    period: "Mar 2024 — Feb 2025",
-    role: "Freelance Developer",
-    company: "Freelance · Remote",
-    description:
-      "One year of freelance work before Mars IT: taking projects from requirements to deployment, communicating with clients, and prioritising maintainable solutions over unnecessary complexity.",
-    tags: ["Freelance", "Remote", "JavaScript", "Web"],
-  },
-];
+const KIND_LABEL = {
+  product: "My product",
+  client: "Client",
+  work: "Mars IT",
+  play: "Game / small",
+};
 
-const $ = (sel, ctx = document) => ctx.querySelector(sel);
-const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
+const $ = (s, c = document) => c.querySelector(s);
+const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+const pad = (n) => String(n).padStart(2, "0");
+const esc = (s) =>
+  String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
-async function loadSectionIncludes() {
-  const targets = $$("[data-include]");
-  if (!targets.length) return;
+/* ---------------- ledger ---------------- */
+function renderLedger() {
+  const ledger = $("#ledger");
+  ledger.innerHTML = WORKS.map((w, i) => {
+    const no = pad(i + 1);
+    const shots = w.images?.length
+      ? `<div class="entry__shots">${w.images
+          .map(
+            (src, k) =>
+              `<button data-work="${i}" data-shot="${k}" aria-label="Open screenshot ${k + 1} of ${esc(w.title)}"><img src="${src}" alt="" loading="lazy"></button>`,
+          )
+          .join("")}</div>`
+      : `<p class="entry__noshot">no screenshot yet —<br>open it live instead →</p>`;
 
-  await Promise.all(
-    targets.map(async (target) => {
-      const path = target.getAttribute("data-include");
-      if (!path) return;
-      try {
-        const res = await fetch(path);
-        if (!res.ok) throw new Error(`Failed to load ${path}`);
-        target.outerHTML = await res.text();
-      } catch (err) {
-        try {
-          const xhr = new XMLHttpRequest();
-          xhr.open("GET", path, false);
-          xhr.send(null);
-          if (xhr.status === 200 || xhr.status === 0) {
-            target.outerHTML = xhr.responseText;
-            return;
-          }
-          throw new Error(`XHR include failed: ${path}`);
-        } catch {
-          target.innerHTML = `<div class="container py-8 text-red-300">Could not load section: ${path}</div>`;
-          console.error(err);
-        }
-      }
+    const links = w.links
+      .map((l) =>
+        l.url
+          ? `<a href="${l.url}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`
+          : `<span>${esc(l.label)}</span>`,
+      )
+      .join("");
+
+    return `
+      <article class="entry reveal" role="listitem" id="w-${no}" data-kind="${w.kind}">
+        <button class="entry__row" aria-expanded="false" aria-controls="w-${no}-body" data-index="${i}">
+          <span class="entry__no">${no}</span>
+          <span class="entry__title">${esc(w.title)}${w.tag ? `<small>${esc(w.tag)}</small>` : ""}</span>
+          <span class="entry__kind">${KIND_LABEL[w.kind]}</span>
+          <span class="entry__year">${w.year}</span>
+          <span class="entry__toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="entry__body" id="w-${no}-body">
+          <div class="entry__inner">
+            <div class="entry__content">
+              <p class="entry__desc">${esc(w.desc)}</p>
+              <p class="entry__stack mono">${w.stack.map((s) => `<span>${esc(s)}</span>`).join("")}</p>
+              <div class="entry__links">${links}</div>
+              ${shots}
+            </div>
+          </div>
+        </div>
+      </article>`;
+  }).join("");
+
+  $("#workCount").textContent = WORKS.length;
+
+  $$(".entry__row", ledger).forEach((row) => {
+    row.addEventListener("click", () => toggleEntry(row.closest(".entry")));
+  });
+
+  $$(".entry__shots button", ledger).forEach((b) =>
+    b.addEventListener("click", () => openViewer(+b.dataset.work, +b.dataset.shot)),
+  );
+}
+
+function toggleEntry(entry, force) {
+  const open = force ?? !entry.classList.contains("is-open");
+  entry.classList.toggle("is-open", open);
+  $(".entry__row", entry).setAttribute("aria-expanded", open);
+}
+
+/* open an entry when arriving from an in-page link like #w-04 */
+function initDeepLinks() {
+  $$('a[href^="#w-"]').forEach((a) =>
+    a.addEventListener("click", () => {
+      const entry = $(a.getAttribute("href"));
+      if (entry) toggleEntry(entry, true);
     }),
   );
 }
 
-function initTheme() {
-  const html = document.documentElement;
-  const toggleBtn = $("#themeToggle");
-  const stored = localStorage.getItem("theme");
-  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-  html.dataset.theme = stored || (prefersDark ? "dark" : "light");
-
-  toggleBtn.addEventListener("click", () => {
-    const next = html.dataset.theme === "dark" ? "light" : "dark";
-    html.dataset.theme = next;
-    localStorage.setItem("theme", next);
-    initParticles();
-  });
-}
-
-function initNavbar() {
-  const navbar = $(".navbar");
-  const hamburger = $("#hamburger");
-  const mobileMenu = $("#mobileMenu");
-  const navLinks = $$(".nav-link");
-  const sections = $$("section[id]");
-
-  window.addEventListener(
-    "scroll",
-    () => {
-      navbar.classList.toggle("scrolled", window.scrollY > 20);
-      highlightActiveSection();
-    },
-    { passive: true },
-  );
-
-  function highlightActiveSection() {
-    let current = "";
-    sections.forEach((sec) => {
-      if (window.scrollY >= sec.offsetTop - 150) {
-        current = sec.id;
-      }
-    });
-    navLinks.forEach((link) => {
-      link.classList.toggle("active", link.dataset.section === current);
-    });
-  }
-  highlightActiveSection();
-
-  hamburger.addEventListener("click", () => {
-    const isOpen = hamburger.classList.toggle("open");
-    hamburger.setAttribute("aria-expanded", isOpen);
-    mobileMenu.hidden = !isOpen;
-  });
-
-  $$(".nav-link").forEach((link) => {
-    link.addEventListener("click", () => {
-      hamburger.classList.remove("open");
-      hamburger.setAttribute("aria-expanded", "false");
-      mobileMenu.hidden = true;
-    });
-  });
-}
-
-function initTypedText() {
-  const el = $("#typedText");
-  if (!el) return;
-  const phrases = [
-    "Frontend Developer",
-    "Performance Nerd",
-    "Cursor Power User",
-    "Ships Real Products",
-    "Creative Coder",
-  ];
-
-  let phraseIndex = 0;
-  let charIndex = 0;
-  let isDeleting = false;
-  let isPaused = false;
-
-  function type() {
-    const phrase = phrases[phraseIndex];
-    const speed = isDeleting ? 45 : 90;
-
-    el.textContent = phrase.substring(0, charIndex);
-
-    if (!isDeleting && charIndex === phrase.length) {
-      isPaused = true;
-      setTimeout(() => {
-        isPaused = false;
-        isDeleting = true;
-      }, 1800);
-    } else if (isDeleting && charIndex === 0) {
-      isDeleting = false;
-      phraseIndex = (phraseIndex + 1) % phrases.length;
-    }
-
-    if (!isPaused) {
-      charIndex += isDeleting ? -1 : 1;
-    }
-
-    setTimeout(type, isPaused ? 1800 : speed);
-  }
-  type();
-}
-
-function initScrollTop() {
-  const btn = $("#scrollTopBtn");
-
-  window.addEventListener(
-    "scroll",
-    () => {
-      btn.hidden = !(window.scrollY > 400);
-    },
-    { passive: true },
-  );
-
-  btn.addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  });
-}
-
-function initScrollReveal() {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          const bar = entry.target.querySelector(".skill-bar");
-          if (bar) {
-            bar.style.width = bar.dataset.level + "%";
-          }
-          observer.unobserve(entry.target);
-        }
+/* ---------------- filters ---------------- */
+function initFilters() {
+  const buttons = $$(".filter");
+  buttons.forEach((b) => {
+    const k = b.dataset.kind;
+    $("sup", b).textContent = k === "all" ? WORKS.length : WORKS.filter((w) => w.kind === k).length;
+    b.addEventListener("click", () => {
+      buttons.forEach((x) => x.classList.toggle("is-on", x === b));
+      $$(".entry").forEach((e) => {
+        e.hidden = k !== "all" && e.dataset.kind !== k;
       });
-    },
-    { threshold: 0.12, rootMargin: "0px 0px -50px 0px" },
-  );
-
-  $$(".fade-up").forEach((el) => observer.observe(el));
-  window._revealObserver = observer;
-}
-
-function renderSkills() {
-  const container = $("#skillsContainer");
-  if (!container) return;
-
-  let html = "";
-
-  SKILLS_DATA.forEach((category) => {
-    html += `
-      <div class="skill-category fade-up">
-        <h3 class="mb-5 flex items-center gap-3 font-['Syne'] text-base font-bold uppercase tracking-[0.12em] text-[var(--text-secondary)] after:h-px after:flex-1 after:bg-[var(--glass-border)]">${category.category}</h3>
-        <div class="grid grid-cols-[repeat(auto-fill,minmax(130px,1fr))] gap-4">
-          ${category.skills
-            .map(
-              (skill) => `
-            <div class="skill-card glass flex cursor-default flex-col items-center gap-3 rounded-[18px] px-4 py-5 transition duration-200 hover:-translate-y-1 hover:shadow-[0_12px_40px_var(--accent-glow)]" role="listitem" aria-label="${skill.name} — ${skill.level}% proficiency">
-              <iconify-icon icon="${skill.icon}" class="skill-icon transition duration-200" width="38" height="38" aria-hidden="true"></iconify-icon>
-              <span class="text-center text-xs font-semibold text-[var(--text-secondary)]">${skill.name}</span>
-              <div class="h-1 w-full overflow-hidden rounded-full bg-[var(--glass-bg)]" role="progressbar" aria-valuenow="${skill.level}" aria-valuemin="0" aria-valuemax="100" aria-label="${skill.name} level">
-                <div class="skill-bar h-full w-0 rounded-full bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] shadow-[0_0_8px_var(--accent-glow)] transition-[width] duration-[1200ms]" data-level="${skill.level}" style="width:0%"></div>
-              </div>
-            </div>
-          `,
-            )
-            .join("")}
-        </div>
-      </div>
-    `;
+    });
   });
-
-  container.innerHTML = html;
-
-  $$(".skill-category").forEach((el) => window._revealObserver.observe(el));
-  $$(".skill-card").forEach((el) => window._revealObserver.observe(el));
 }
 
-function initImageModal() {
-  const modal = document.createElement("div");
-  modal.id = "imgModal";
-  modal.className =
-    "fixed inset-0 z-[9999] hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4";
-  modal.innerHTML = `
-    <button id="imgModalClose" class="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white text-xl transition hover:bg-white/25" aria-label="Close">✕</button>
-    <img id="imgModalImg" src="" alt="" class="max-h-[90vh] max-w-[90vw] rounded-2xl object-contain shadow-2xl select-none">
-    <p id="imgModalCaption" class="absolute bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-black/60 px-4 py-1.5 text-sm text-white backdrop-blur"></p>
-  `;
-  document.body.appendChild(modal);
+/* ---------------- cursor preview ---------------- */
+function initPeek() {
+  const peek = $("#peek");
+  if (!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
 
-  const close = () => {
-    modal.classList.remove("flex");
-    modal.classList.add("hidden");
-    document.body.style.overflow = "";
+  let x = 0, y = 0, cx = 0, cy = 0, raf = 0;
+  const follow = () => {
+    cx += (x - cx) * 0.18;
+    cy += (y - cy) * 0.18;
+    peek.style.left = cx + 40 + "px";
+    peek.style.top = cy + "px";
+    raf = Math.abs(x - cx) + Math.abs(y - cy) > 0.5 ? requestAnimationFrame(follow) : 0;
   };
 
-  modal.addEventListener("click", (e) => {
-    if (e.target === modal) close();
+  $$(".entry__row").forEach((row) => {
+    const w = WORKS[+row.dataset.index];
+    if (!w.images?.length) return;
+    row.addEventListener("mouseenter", (e) => {
+      if (row.closest(".entry").classList.contains("is-open")) return;
+      peek.style.backgroundImage = `url("${w.images[0]}")`;
+      cx = x = e.clientX;
+      cy = y = e.clientY;
+      peek.classList.add("is-on");
+      follow();
+    });
+    row.addEventListener("mousemove", (e) => {
+      x = e.clientX;
+      y = e.clientY;
+      if (!raf) raf = requestAnimationFrame(follow);
+    });
+    row.addEventListener("mouseleave", () => peek.classList.remove("is-on"));
+    row.addEventListener("click", () => peek.classList.remove("is-on"));
   });
-  modal.querySelector("#imgModalClose").addEventListener("click", close);
+}
+
+/* ---------------- screenshot viewer ---------------- */
+let viewerState = { work: 0, shot: 0 };
+
+function openViewer(work, shot) {
+  viewerState = { work, shot };
+  paintViewer();
+  $("#viewer").showModal();
+}
+
+function paintViewer() {
+  const imgs = WORKS[viewerState.work].images;
+  $("#viewerImg").src = imgs[viewerState.shot];
+  $("#viewerImg").alt = `${WORKS[viewerState.work].title}, screenshot ${viewerState.shot + 1}`;
+  $("#viewerCount").textContent = `${WORKS[viewerState.work].title} — ${viewerState.shot + 1} / ${imgs.length}`;
+  const multi = imgs.length > 1;
+  $("#viewerPrev").hidden = !multi;
+  $("#viewerNext").hidden = !multi;
+}
+
+function stepViewer(d) {
+  const n = WORKS[viewerState.work].images.length;
+  viewerState.shot = (viewerState.shot + d + n) % n;
+  paintViewer();
+}
+
+function initViewer() {
+  const v = $("#viewer");
+  $("#viewerClose").addEventListener("click", () => v.close());
+  $("#viewerPrev").addEventListener("click", () => stepViewer(-1));
+  $("#viewerNext").addEventListener("click", () => stepViewer(1));
+  v.addEventListener("click", (e) => {
+    if (e.target === v) v.close();
+  });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") close();
+    if (!v.open) return;
+    if (e.key === "ArrowLeft") stepViewer(-1);
+    if (e.key === "ArrowRight") stepViewer(1);
   });
 }
 
-function openImageModal(src, caption = "") {
-  const modal = document.getElementById("imgModal");
-  if (!modal) return;
-  modal.querySelector("#imgModalImg").src = src;
-  modal.querySelector("#imgModalCaption").textContent = caption;
-  modal.classList.remove("hidden");
-  modal.classList.add("flex");
-  document.body.style.overflow = "hidden";
-}
-
-function renderProjects() {
-  const grid = $("#projectsGrid");
-  const filterBtns = $$(".filter-btn");
-  if (!grid) return;
-
-  function renderCards(filter = "all") {
-    grid.innerHTML = "";
-
-    PROJECTS_DATA.forEach((project, i) => {
-      const isHidden = filter !== "all" && project.category !== filter;
-
-      const btnBase =
-        "inline-flex items-center gap-2 rounded-full border px-5 py-2.5 text-sm font-semibold transition";
-      const btnActive = `border-[var(--glass-border)] bg-[var(--glass-bg)] text-[var(--text-secondary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] hover:shadow-[0_0_12px_var(--accent-glow)]`;
-      const btnLocked =
-        "border-white/20 bg-white/5 text-white/40 cursor-not-allowed";
-
-      const liveBtn = project.liveUrl
-        ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="${btnBase} ${btnActive}" aria-label="Live demo of ${project.title}">🔗 Live Server</a>`
-        : project.liveLocked
-          ? `<span class="${btnBase} ${btnLocked}" title="Private — access restricted">🔒 Live Server</span>`
-          : "";
-      const codeBtn = project.codeUrl
-        ? `<a href="${project.codeUrl}" target="_blank" rel="noopener noreferrer" class="${btnBase} ${btnActive}" aria-label="Source code of ${project.title}">⚡ Code</a>`
-        : "";
-
-      const imgs = project.images || (project.image ? [project.image] : []);
-      const hasCarousel = imgs.length > 1;
-
-      const carouselId = `carousel-${i}`;
-      const thumbnail = imgs.length
-        ? `<img id="${carouselId}" src="${imgs[0]}" alt="${project.title}" class="h-full w-full object-cover" loading="lazy" data-imgs='${JSON.stringify(imgs)}' data-idx="0">`
-        : `<div class="flex h-full w-full items-center justify-center text-5xl" aria-hidden="true">${project.emoji || ""}</div>`;
-
-      const navBtns = hasCarousel
-        ? `<button class="carousel-prev absolute left-2 top-1/2 -translate-y-1/2 flex h-8 w-8 items-center justify-center rounded-full bg-black/50 text-white backdrop-blur transition hover:bg-black/70" data-target="${carouselId}" aria-label="Previous image">‹</button>
-           <button class="carousel-next absolute right-2 top-1/2 -translate-y-1/2 flex h-8 w-8 items-center justify-center rounded-full bg-black/50 text-white backdrop-blur transition hover:bg-black/70" data-target="${carouselId}" aria-label="Next image">›</button>
-           <span class="carousel-counter absolute bottom-2 left-1/2 -translate-x-1/2 rounded-full bg-black/50 px-2 py-0.5 text-[0.65rem] text-white backdrop-blur" data-counter="${carouselId}">1 / ${imgs.length}</span>`
-        : "";
-
-      const card = document.createElement("article");
-      card.className = `project-card glass overflow-hidden rounded-[28px] transition duration-300 hover:-translate-y-2 hover:shadow-[0_20px_60px_var(--glass-shadow),0_0_30px_var(--accent-glow)]${isHidden ? " hidden" : ""}`;
-      card.style.transitionDelay = `${i * 0.08}s`;
-      card.setAttribute("aria-label", project.title);
-
-      card.innerHTML = `
-        <div class="relative h-[200px] overflow-hidden" style="background: ${project.gradient}">
-          ${thumbnail}
-          ${navBtns}
-          <span class="absolute right-4 top-4 rounded-full bg-black/50 px-3 py-1 text-[0.7rem] font-bold uppercase tracking-[0.06em] text-white backdrop-blur">${project.category}</span>
-        </div>
-        <div class="p-6">
-          <h3 class="mb-2 font-['Syne'] text-lg font-bold">${project.title}</h3>
-          <p class="mb-4 text-sm leading-relaxed text-[var(--text-secondary)]">${project.desc}</p>
-          <div class="mb-5 flex flex-wrap gap-2" aria-label="Technologies used">
-            ${project.stack.map((t) => `<span class="rounded-full border border-[var(--glass-border)] bg-[var(--glass-bg)] px-2.5 py-1 text-[0.72rem] font-semibold text-[var(--text-secondary)]">${t}</span>`).join("")}
-          </div>
-          <div class="flex flex-wrap gap-3">${liveBtn}${codeBtn}</div>
-        </div>
-      `;
-
-      grid.appendChild(card);
-
-      const imgWrapper = card.querySelector(".relative");
-      if (imgWrapper) {
-        imgWrapper.style.cursor = "zoom-in";
-        imgWrapper.addEventListener("click", (e) => {
-          if (
-            e.target.closest(".carousel-prev") ||
-            e.target.closest(".carousel-next")
-          )
-            return;
-          const currentImg = card.querySelector(`#${carouselId}`);
-          const src = currentImg ? currentImg.src : imgs[0] || "";
-          if (src) openImageModal(src, project.title);
-        });
-      }
-
-      if (hasCarousel) {
-        card.querySelector(".carousel-prev").addEventListener("click", (e) => {
-          e.stopPropagation();
-          const img = card.querySelector(`#${carouselId}`);
-          const allImgs = JSON.parse(img.dataset.imgs);
-          const idx =
-            (parseInt(img.dataset.idx) - 1 + allImgs.length) % allImgs.length;
-          img.src = allImgs[idx];
-          img.dataset.idx = idx;
-          card.querySelector(`[data-counter="${carouselId}"]`).textContent =
-            `${idx + 1} / ${allImgs.length}`;
-        });
-        card.querySelector(".carousel-next").addEventListener("click", (e) => {
-          e.stopPropagation();
-          const img = card.querySelector(`#${carouselId}`);
-          const allImgs = JSON.parse(img.dataset.imgs);
-          const idx = (parseInt(img.dataset.idx) + 1) % allImgs.length;
-          img.src = allImgs[idx];
-          img.dataset.idx = idx;
-          card.querySelector(`[data-counter="${carouselId}"]`).textContent =
-            `${idx + 1} / ${allImgs.length}`;
-        });
-      }
-
-      requestAnimationFrame(() => window._revealObserver.observe(card));
-    });
-  }
-
-  renderCards();
-
-  const activeFilterClasses = [
-    "bg-gradient-to-br",
-    "from-[var(--accent-primary)]",
-    "to-[var(--accent-secondary)]",
-    "text-white",
-    "shadow-[0_4px_18px_var(--accent-glow)]",
-    "border-transparent",
-  ];
-  const inactiveFilterClasses = [
-    "bg-[var(--glass-bg)]",
-    "text-[var(--text-secondary)]",
-    "border-[var(--glass-border)]",
-  ];
-
-  filterBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      filterBtns.forEach((b) => {
-        b.classList.remove("active", ...activeFilterClasses);
-        b.classList.add(...inactiveFilterClasses);
-      });
-      btn.classList.add("active", ...activeFilterClasses);
-      btn.classList.remove(...inactiveFilterClasses);
-      renderCards(btn.dataset.filter);
-    });
+/* ---------------- small things ---------------- */
+function initClock() {
+  const el = $("#clock");
+  const fmt = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Tashkent",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
   });
+  const tick = () => (el.textContent = fmt.format(new Date()));
+  tick();
+  setInterval(tick, 1000);
+
+  const y = new Date().getFullYear();
+  $("#year").textContent = y;
+  $("#year2").textContent = y;
 }
 
-function renderExperience() {
-  const timeline = $("#timeline");
-  if (!timeline) return;
-
-  timeline.innerHTML = EXPERIENCE_DATA.map(
-    (exp, i) => `
-    <div class="relative pb-10 pl-14 last:pb-0" style="transition-delay:${i * 0.12}s">
-      <div class="absolute left-[10px] top-[6px] h-[22px] w-[22px] rounded-full border-[3px] border-[var(--bg-base)] bg-gradient-to-br from-[var(--accent-primary)] to-[var(--accent-secondary)] shadow-[0_0_15px_var(--accent-glow)]" aria-hidden="true"></div>
-      <div class="glass rounded-[18px] px-7 py-6 transition duration-200 hover:translate-x-1.5">
-        <p class="mb-1 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--accent-primary)]">${exp.period}</p>
-        <h3 class="mb-1 font-['Syne'] text-[1.1rem] font-bold">${exp.role}</h3>
-        <p class="mb-3 text-sm text-[var(--text-secondary)]">${exp.company}</p>
-        <p class="mb-3 text-sm leading-7 text-[var(--text-secondary)]">${exp.description}</p>
-        <div class="flex flex-wrap gap-2" aria-label="Skills used">
-          ${exp.tags.map((tag) => `<span class="rounded-full border border-[rgba(124,107,255,0.3)] bg-[var(--accent-glow)] px-2.5 py-1 text-[0.7rem] font-semibold text-[var(--accent-primary)]">${tag}</span>`).join("")}
-        </div>
-      </div>
-    </div>
-  `,
-  ).join("");
-
-  $$("#timeline > div").forEach((el) => window._revealObserver.observe(el));
-}
-
-function initContactForm() {
-  const form = $("#contactForm");
-  if (!form) return;
-
-  const submitBtn = $("#submitBtn");
-  const successMsg = $("#formSuccess");
-
-  const validators = {
-    name: (v) =>
-      v.trim().length >= 2 ? "" : "Please enter your full name (min 2 chars).",
-    email: (v) =>
-      /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim())
-        ? ""
-        : "Please enter a valid email address.",
-    subject: (v) =>
-      v.trim().length >= 3 ? "" : "Subject must be at least 3 characters.",
-    message: (v) =>
-      v.trim().length >= 15 ? "" : "Message must be at least 15 characters.",
-  };
-
-  function validateField(fieldId) {
-    const input = $(`#${fieldId}Input`);
-    const error = $(`#${fieldId}Error`);
-    const msg = validators[fieldId](input.value);
-    input.classList.toggle("error", !!msg);
-    input.classList.toggle("border-[#ff4e6a]", !!msg);
-    input.classList.toggle("shadow-[0_0_0_3px_rgba(255,78,106,0.2)]", !!msg);
-    error.textContent = msg;
-    return !msg;
-  }
-
-  ["name", "email", "subject", "message"].forEach((fieldId) => {
-    $(`#${fieldId}Input`).addEventListener("blur", () =>
-      validateField(fieldId),
-    );
-    $(`#${fieldId}Input`).addEventListener("input", () => {
-      if ($(`#${fieldId}Input`).classList.contains("error"))
-        validateField(fieldId);
-    });
-  });
-
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-
-    const fields = ["name", "email", "subject", "message"];
-    const allValid = fields.every((f) => validateField(f));
-    if (!allValid) return;
-
-    submitBtn.disabled = true;
-    $("[data-text]", submitBtn);
-    $(".btn-text", submitBtn).hidden = true;
-    $(".btn-loading", submitBtn).hidden = false;
-
-    await new Promise((resolve) => setTimeout(resolve, 1600));
-
-    form.reset();
-    fields.forEach((f) => {
-      $(`#${f}Input`).classList.remove(
-        "error",
-        "border-[#ff4e6a]",
-        "shadow-[0_0_0_3px_rgba(255,78,106,0.2)]",
-      );
-    });
-    submitBtn.disabled = false;
-    $(".btn-text", submitBtn).hidden = false;
-    $(".btn-loading", submitBtn).hidden = true;
-    successMsg.hidden = false;
-
-    setTimeout(() => {
-      successMsg.hidden = true;
-    }, 5000);
-  });
-}
-
-function initParticles() {
-  const canvas = $("#particles-canvas");
-  if (!canvas) return;
-
-  const ctx = canvas.getContext("2d");
-  const isDark = document.documentElement.dataset.theme === "dark";
-
-  function resize() {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-  }
-  resize();
-  window.addEventListener("resize", resize, { passive: true });
-
-  const PARTICLE_COUNT = Math.min(60, Math.floor(window.innerWidth / 20));
-  const particles = [];
-
-  const colours = isDark
-    ? ["rgba(124,107,255,0.6)", "rgba(0,229,255,0.5)", "rgba(255,100,200,0.4)"]
-    : [
-        "rgba(124,107,255,0.25)",
-        "rgba(0,229,255,0.2)",
-        "rgba(255,100,200,0.15)",
-      ];
-
-  class Particle {
-    constructor() {
-      this.reset(true);
-    }
-    reset(init = false) {
-      this.x = Math.random() * canvas.width;
-      this.y = init ? Math.random() * canvas.height : canvas.height + 10;
-      this.r = Math.random() * 2 + 0.5;
-      this.vy = -(Math.random() * 0.4 + 0.15);
-      this.vx = (Math.random() - 0.5) * 0.2;
-      this.alpha = Math.random() * 0.6 + 0.2;
-      this.color = colours[Math.floor(Math.random() * colours.length)];
-    }
-    update() {
-      this.x += this.vx;
-      this.y += this.vy;
-      if (this.y < -10) this.reset();
-    }
-    draw() {
-      ctx.save();
-      ctx.globalAlpha = this.alpha;
-      ctx.fillStyle = this.color;
-      ctx.beginPath();
-      ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.restore();
-    }
-  }
-
-  particles.length = 0;
-  for (let i = 0; i < PARTICLE_COUNT; i++) {
-    particles.push(new Particle());
-  }
-
-  if (window._particleRAF) cancelAnimationFrame(window._particleRAF);
-
-  function loop() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-    for (let i = 0; i < particles.length; i++) {
-      for (let j = i + 1; j < particles.length; j++) {
-        const dx = particles[i].x - particles[j].x;
-        const dy = particles[i].y - particles[j].y;
-        const dist = Math.sqrt(dx * dx + dy * dy);
-        if (dist < 110) {
-          ctx.save();
-          ctx.globalAlpha = (1 - dist / 110) * 0.15;
-          ctx.strokeStyle = isDark ? "#7c6bff" : "#a899ff";
-          ctx.lineWidth = 0.6;
-          ctx.beginPath();
-          ctx.moveTo(particles[i].x, particles[i].y);
-          ctx.lineTo(particles[j].x, particles[j].y);
-          ctx.stroke();
-          ctx.restore();
+function initReveal() {
+  const io = new IntersectionObserver(
+    (entries) =>
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add("is-in");
+          io.unobserve(e.target);
         }
-      }
-    }
-
-    particles.forEach((p) => {
-      p.update();
-      p.draw();
-    });
-    window._particleRAF = requestAnimationFrame(loop);
-  }
-  loop();
-}
-
-function initSmoothScroll() {
-  $$('a[href^="#"]').forEach((anchor) => {
-    anchor.addEventListener("click", (e) => {
-      const targetId = anchor.getAttribute("href").slice(1);
-      const target = document.getElementById(targetId);
-      if (!target) return;
-      e.preventDefault();
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
+      }),
+    { rootMargin: "0px 0px -8% 0px" },
+  );
+  $$(".reveal, .section__head, .toolbox > div, .record li").forEach((el) => {
+    el.classList.add("reveal");
+    io.observe(el);
   });
 }
 
-function initHeroReveal() {
-  $$("#hero .fade-up").forEach((el) => {
-    setTimeout(() => el.classList.add("visible"), 100);
-  });
+function initNavHighlight() {
+  const links = $$(".topbar__nav a");
+  const io = new IntersectionObserver(
+    (entries) =>
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        links.forEach((l) => l.classList.toggle("is-here", l.getAttribute("href") === "#" + e.target.id));
+      }),
+    { rootMargin: "-45% 0px -50% 0px" },
+  );
+  $$("section[id]").forEach((s) => io.observe(s));
 }
 
-function initVisibilityPause() {
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) {
-      cancelAnimationFrame(window._particleRAF);
-    } else {
-      initParticles();
-    }
-  });
-}
-
-async function bootstrap() {
-  await loadSectionIncludes();
-  initTheme();
-  initNavbar();
-  initTypedText();
-  initScrollTop();
-  initScrollReveal();
-  initImageModal();
-  renderSkills();
-  renderProjects();
-  renderExperience();
-  initContactForm();
-  initParticles();
-  initVisibilityPause();
-  initSmoothScroll();
-  initHeroReveal();
-}
-
-bootstrap();
+renderLedger();
+initFilters();
+initDeepLinks();
+initPeek();
+initViewer();
+initClock();
+initReveal();
+initNavHighlight();
