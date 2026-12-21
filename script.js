@@ -12,6 +12,7 @@ const WORKS = [
     kind: "product",
     desc: "A notebook for tradesmen and foremen: attendance, pay, advances and the rest of what used to live in a paper daftar. Rebuilt from scratch in TypeScript.",
     stack: ["TypeScript", "Vercel"],
+    images: ["images/UstaDaftar-1.jpg", "images/UstaDaftar-2.jpg", "images/UstaDaftar-3.jpg", "images/UstaDaftar-4.jpg"],
     links: [
       { label: "Open the app", url: "https://usta-daftar-new.vercel.app" },
       { label: "v1", url: "https://usta-daftar.vercel.app" },
@@ -24,6 +25,7 @@ const WORKS = [
     kind: "product",
     desc: "The admin side of Usta Daftar — users, activity, sign-ins and the Telegram bot, in one panel.",
     stack: ["TypeScript", "Charts"],
+    images: ["images/UstaAnalytics-1.jpg"],
     links: [
       { label: "Open", url: "https://usta-daftar-analytics.vercel.app" },
       { label: "Code", url: "https://github.com/Yuter777/usta-daftar-analytics" },
@@ -33,8 +35,9 @@ const WORKS = [
     title: "Bura",
     year: 2026,
     kind: "play",
-    desc: "Bura, the card game, playable in the browser.",
+    desc: "Bura, the classic card game, in the browser: play the computer offline or real people online, with missions, levels and full rules.",
     stack: ["TypeScript"],
+    images: ["images/Bura-1.jpg", "images/Bura-2.jpg", "images/Bura-3.jpg", "images/Bura-4.jpg"],
     links: [
       { label: "Play", url: "https://bura-karta.vercel.app" },
       { label: "Code", url: "https://github.com/Yuter777/Bura" },
@@ -77,6 +80,7 @@ const WORKS = [
     kind: "client",
     desc: "Online store for a sports nutrition shop.",
     stack: ["HTML", "CSS", "JavaScript"],
+    images: ["images/SportMuscle-1.jpg", "images/SportMuscle-2.jpg", "images/SportMuscle-3.jpg", "images/SportMuscle-4.jpg", "images/SportMuscle-5.jpg"],
     links: [
       { label: "sportmuscle.uz", url: "https://www.sportmuscle.uz/" },
       { label: "Code", url: "https://github.com/Yuter777/SportMuscle" },
@@ -86,8 +90,9 @@ const WORKS = [
     title: "XarajatAI",
     year: 2026,
     kind: "product",
-    desc: "Expense tracker — write down what you spent, see where the money goes.",
+    desc: "Pul Daftar — an AI budget book: log spending and income, and let AI sort out where the money goes.",
     stack: ["Vue 3"],
+    images: ["images/XarajatAI-1.jpg", "images/XarajatAI-2.jpg"],
     links: [
       { label: "Open", url: "https://xarajat-ai.vercel.app" },
       { label: "Code", url: "https://github.com/Yuter777/XarajatAI" },
@@ -99,6 +104,7 @@ const WORKS = [
     kind: "client",
     desc: "Storefront for sports food and nutrition.",
     stack: ["JavaScript"],
+    images: ["images/SportFood-1.jpg", "images/SportFood-2.jpg", "images/SportFood-3.jpg", "images/SportFood-4.jpg"],
     links: [
       { label: "Open", url: "https://sport-food-jet.vercel.app" },
       { label: "Code", url: "https://github.com/Yuter777/SportFood" },
@@ -111,7 +117,6 @@ const WORKS = [
     desc: "A small tracker for the goals of the day.",
     stack: ["HTML", "CSS", "JavaScript"],
     links: [
-      { label: "Open", url: "https://daily-goal-kohl.vercel.app" },
       { label: "Code", url: "https://github.com/Yuter777/DailyGoal" },
     ],
   },
