@@ -20,18 +20,6 @@ const WORKS = [
     ],
   },
   {
-    title: "Usta Daftar Analytics",
-    year: 2026,
-    kind: "product",
-    desc: "The admin side of Usta Daftar — users, activity, sign-ins and the Telegram bot, in one panel.",
-    stack: ["TypeScript", "Charts"],
-    images: ["images/UstaAnalytics-1.jpg"],
-    links: [
-      { label: "Open", url: "https://usta-daftar-analytics.vercel.app" },
-      { label: "Code", url: "https://github.com/Yuter777/usta-daftar-analytics" },
-    ],
-  },
-  {
     title: "Bura",
     year: 2026,
     kind: "play",
@@ -48,30 +36,11 @@ const WORKS = [
     year: 2026,
     kind: "client",
     desc: "Website for a car headlight workshop — headlight repair, sale and buy-back.",
-    stack: ["TypeScript", "GSAP", "Lenis", "Three.js"],
-    images: ["images/CarsLight.png"],
+    stack: ["Nuxt", "TypeScript", "Nuxt Image"],
+    images: ["images/Dalniy-1.jpg", "images/Dalniy-2.jpg", "images/Dalniy-3.jpg", "images/Dalniy-4.jpg", "images/Dalniy-5.jpg"],
     links: [
       { label: "dalniy.uz", url: "https://dalniy.uz" },
       { label: "Code", url: "https://github.com/Yuter777/Dalniy_uz" },
-    ],
-  },
-  {
-    title: "MarketAI",
-    year: 2026,
-    kind: "product",
-    desc: "A marketplace for shops that lives inside Telegram.",
-    stack: ["Python", "Telegram Bot API"],
-    links: [{ label: "Code", url: "https://github.com/Yuter777/MarketAI" }],
-  },
-  {
-    title: "Davomat hisobi",
-    year: 2026,
-    kind: "client",
-    desc: "For a furniture workshop (Alayskiy Mebel): takes the attendance and payroll Google Sheet and makes it readable for everyone.",
-    stack: ["Vue 3", "Google Sheets"],
-    links: [
-      { label: "Open", url: "https://davomat-hisobi.vercel.app" },
-      { label: "Code", url: "https://github.com/Yuter777/Davomat-hisob" },
     ],
   },
   {
@@ -87,18 +56,6 @@ const WORKS = [
     ],
   },
   {
-    title: "XarajatAI",
-    year: 2026,
-    kind: "product",
-    desc: "Pul Daftar — an AI budget book: log spending and income, and let AI sort out where the money goes.",
-    stack: ["Vue 3"],
-    images: ["images/XarajatAI-1.jpg", "images/XarajatAI-2.jpg"],
-    links: [
-      { label: "Open", url: "https://xarajat-ai.vercel.app" },
-      { label: "Code", url: "https://github.com/Yuter777/XarajatAI" },
-    ],
-  },
-  {
     title: "SportFood",
     year: 2026,
     kind: "client",
@@ -111,22 +68,12 @@ const WORKS = [
     ],
   },
   {
-    title: "Daily Goal",
-    year: 2026,
-    kind: "play",
-    desc: "A small tracker for the goals of the day.",
-    stack: ["HTML", "CSS", "JavaScript"],
-    links: [
-      { label: "Code", url: "https://github.com/Yuter777/DailyGoal" },
-    ],
-  },
-  {
     title: "Qazo Namoz",
     year: 2026,
     kind: "product",
     desc: "Helps Muslims count and make up missed prayers (qazo). Synced through Firebase so the count follows you between devices.",
     stack: ["Vue 3", "Pinia", "Tailwind", "Firebase", "Firestore", "Element Plus"],
-    images: ["images/Qazonamozi.png"],
+    images: ["images/Qazonamozi.png", "images/Qazo-1.jpg", "images/Qazo-2.jpg", "images/Qazo-5.jpg"],
     links: [
       { label: "Open", url: "https://qazo-namoz.vercel.app/" },
       { label: "Code", url: "https://github.com/Yuter777/Qazo-Namoz" },
@@ -138,22 +85,10 @@ const WORKS = [
     kind: "client",
     desc: "Site for a facade company working with aluminium composite panels — services and finished projects.",
     stack: ["Vue 3", "Tailwind", "GSAP", "Lenis", "Three.js"],
-    images: ["images/Alucabond.png"],
+    images: ["images/Alucabond.png", "images/Alucabond-1.jpg", "images/Alucabond-2.jpg", "images/Alucabond-3.jpg", "images/Alucabond-4.jpg", "images/Alucabond-5.jpg"],
     links: [
       { label: "Open", url: "https://alucabond-master.vercel.app/" },
       { label: "Code", url: "https://github.com/Yuter777/Alucabond-Master" },
-    ],
-  },
-  {
-    title: "Toyana",
-    year: 2026,
-    kind: "product",
-    desc: "Keeps track of to'yana — the money and gifts exchanged at Uzbek weddings — so a family knows who gave what, and what to return.",
-    stack: ["Vue 3", "Pinia", "Tailwind", "Chart.js"],
-    images: ["images/Toyana.png"],
-    links: [
-      { label: "Open", url: "https://toyana.vercel.app/" },
-      { label: "Code", url: "https://github.com/Yuter777/Toyana" },
     ],
   },
   {
@@ -162,7 +97,7 @@ const WORKS = [
     kind: "client",
     desc: "A bakery's site: the cakes, and a way to order one.",
     stack: ["Vue 3", "Tailwind", "GSAP", "Lenis", "Three.js"],
-    images: ["images/By_cakelend.png"],
+    images: ["images/By_cakelend.png", "images/Cakelend-1.jpg", "images/Cakelend-2.jpg", "images/Cakelend-3.jpg", "images/Cakelend-4.jpg", "images/Cakelend-5.jpg"],
     links: [
       { label: "Open", url: "https://by-cakelend.vercel.app/" },
       { label: "Code", url: "https://github.com/Yuter777/by.cakelend" },
@@ -174,7 +109,7 @@ const WORKS = [
     kind: "play",
     desc: "Guess the country by its flag. Geography quiz, no framework.",
     stack: ["HTML", "CSS", "JavaScript"],
-    images: ["images/Flag-game.png"],
+    images: ["images/Flag-game.png", "images/Flag-1.jpg", "images/Flag-2.jpg", "images/Flag-3.jpg", "images/Flag-4.jpg", "images/Flag-5.jpg"],
     links: [
       { label: "Play", url: "https://which-flag-game.vercel.app/" },
       { label: "Code", url: "https://github.com/Yuter777/Which-flag-game" },
