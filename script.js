@@ -44,18 +44,6 @@ const WORKS = [
     ],
   },
   {
-    title: "SportMuscle",
-    year: 2026,
-    kind: "client",
-    desc: "Online store for a sports nutrition shop.",
-    stack: ["HTML", "CSS", "JavaScript"],
-    images: ["images/SportMuscle-1.jpg", "images/SportMuscle-2.jpg", "images/SportMuscle-3.jpg", "images/SportMuscle-4.jpg", "images/SportMuscle-5.jpg"],
-    links: [
-      { label: "sportmuscle.uz", url: "https://www.sportmuscle.uz/" },
-      { label: "Code", url: "https://github.com/Yuter777/SportMuscle" },
-    ],
-  },
-  {
     title: "SportFood",
     year: 2026,
     kind: "client",
